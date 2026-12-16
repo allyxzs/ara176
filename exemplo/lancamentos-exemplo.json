@@ -1,0 +1,216 @@
+{
+ "saldo_inicial": 5000,
+ "lancamentos": [
+  {
+   "mes": "2026-01",
+   "tipo": "receita",
+   "categoria": "vendas no balcão",
+   "valor": 18200
+  },
+  {
+   "mes": "2026-01",
+   "tipo": "custo",
+   "categoria": "insumos",
+   "valor": 7100,
+   "natureza": "variavel"
+  },
+  {
+   "mes": "2026-01",
+   "tipo": "custo",
+   "categoria": "aluguel",
+   "valor": 3200,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-01",
+   "tipo": "custo",
+   "categoria": "equipe",
+   "valor": 6800,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-01",
+   "tipo": "custo",
+   "categoria": "energia e gás",
+   "valor": 1450,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-02",
+   "tipo": "receita",
+   "categoria": "vendas no balcão",
+   "valor": 16900
+  },
+  {
+   "mes": "2026-02",
+   "tipo": "custo",
+   "categoria": "insumos",
+   "valor": 6700,
+   "natureza": "variavel"
+  },
+  {
+   "mes": "2026-02",
+   "tipo": "custo",
+   "categoria": "aluguel",
+   "valor": 3200,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-02",
+   "tipo": "custo",
+   "categoria": "equipe",
+   "valor": 6800,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-02",
+   "tipo": "custo",
+   "categoria": "energia e gás",
+   "valor": 1450,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-03",
+   "tipo": "receita",
+   "categoria": "vendas no balcão",
+   "valor": 19800
+  },
+  {
+   "mes": "2026-03",
+   "tipo": "custo",
+   "categoria": "insumos",
+   "valor": 7600,
+   "natureza": "variavel"
+  },
+  {
+   "mes": "2026-03",
+   "tipo": "custo",
+   "categoria": "aluguel",
+   "valor": 3200,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-03",
+   "tipo": "custo",
+   "categoria": "equipe",
+   "valor": 6800,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-03",
+   "tipo": "custo",
+   "categoria": "energia e gás",
+   "valor": 1450,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-04",
+   "tipo": "receita",
+   "categoria": "vendas no balcão",
+   "valor": 21400
+  },
+  {
+   "mes": "2026-04",
+   "tipo": "custo",
+   "categoria": "insumos",
+   "valor": 8200,
+   "natureza": "variavel"
+  },
+  {
+   "mes": "2026-04",
+   "tipo": "custo",
+   "categoria": "aluguel",
+   "valor": 3200,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-04",
+   "tipo": "custo",
+   "categoria": "equipe",
+   "valor": 6800,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-04",
+   "tipo": "custo",
+   "categoria": "energia e gás",
+   "valor": 1450,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-05",
+   "tipo": "receita",
+   "categoria": "vendas no balcão",
+   "valor": 22600
+  },
+  {
+   "mes": "2026-05",
+   "tipo": "custo",
+   "categoria": "insumos",
+   "valor": 8600,
+   "natureza": "variavel"
+  },
+  {
+   "mes": "2026-05",
+   "tipo": "custo",
+   "categoria": "aluguel",
+   "valor": 3200,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-05",
+   "tipo": "custo",
+   "categoria": "equipe",
+   "valor": 6800,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-05",
+   "tipo": "custo",
+   "categoria": "energia e gás",
+   "valor": 1450,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-06",
+   "tipo": "receita",
+   "categoria": "vendas no balcão",
+   "valor": 24100
+  },
+  {
+   "mes": "2026-06",
+   "tipo": "custo",
+   "categoria": "insumos",
+   "valor": 9100,
+   "natureza": "variavel"
+  },
+  {
+   "mes": "2026-06",
+   "tipo": "custo",
+   "categoria": "aluguel",
+   "valor": 3200,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-06",
+   "tipo": "custo",
+   "categoria": "equipe",
+   "valor": 6800,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-06",
+   "tipo": "custo",
+   "categoria": "energia e gás",
+   "valor": 1450,
+   "natureza": "fixo"
+  },
+  {
+   "mes": "2026-02",
+   "tipo": "custo",
+   "categoria": "conserto do forno",
+   "valor": 3900,
+   "natureza": "variavel"
+  }
+ ]
+}
